@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290">
+  <rect width="600" height="290" fill="#ffffff"/>
+  <text x="300" y="30" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" font-weight="700" fill="#111827">Confusion matrix on the test set</text>
+  <text x="300" y="50" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#4b5563">rows = true label, columns = model prediction</text>
+  <text x="26" y="150" font-family="Segoe UI, Arial" font-size="12" fill="#4b5563" transform="rotate(-90 26 150)" text-anchor="middle">True label</text>
+  <text x="150" y="80" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="600" fill="#111827">Legitimate</text>
+  <text x="390" y="80" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="600" fill="#111827">Phishing</text>
+  <text x="300" y="285" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#4b5563">Predicted label</text>
+  <text x="42" y="150" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="600" fill="#111827" transform="rotate(-90 42 150)">Legit</text>
+  <text x="42" y="238" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="600" fill="#111827" transform="rotate(-90 42 238)">Phish</text>
+  
+  <rect x="90" y="92" width="220" height="110" rx="10" fill="#3e9a6a" stroke="#1b1f2a" stroke-width="1"/>
+  <text x="200" y="140" text-anchor="middle" font-family="Segoe UI, Arial" font-size="34" font-weight="700" fill="#ffffff">557</text>
+  <text x="200" y="170" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" fill="#ffffff">correct negatives</text>
+  
+  <rect x="320" y="92" width="220" height="110" rx="10" fill="#f6e5e5" stroke="#1b1f2a" stroke-width="1"/>
+  <text x="430" y="140" text-anchor="middle" font-family="Segoe UI, Arial" font-size="34" font-weight="700" fill="#ffffff">2</text>
+  <text x="430" y="170" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" fill="#ffffff">false positives</text>
+  
+  <rect x="90" y="212" width="220" height="110" rx="10" fill="#f6e4e4" stroke="#1b1f2a" stroke-width="1"/>
+  <text x="200" y="260" text-anchor="middle" font-family="Segoe UI, Arial" font-size="34" font-weight="700" fill="#ffffff">5</text>
+  <text x="200" y="290" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" fill="#ffffff">false negatives</text>
+  
+  <rect x="320" y="212" width="220" height="110" rx="10" fill="#3e9a6a" stroke="#1b1f2a" stroke-width="1"/>
+  <text x="430" y="260" text-anchor="middle" font-family="Segoe UI, Arial" font-size="34" font-weight="700" fill="#ffffff">492</text>
+  <text x="430" y="290" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" fill="#ffffff">correct positives</text>
+</svg>

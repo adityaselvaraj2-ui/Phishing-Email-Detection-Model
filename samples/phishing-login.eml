@@ -1,0 +1,22 @@
+Return-Path: <security@paypa1-support.com>
+From: PayPal Security <security@paypa1-support.com>
+To: sarah.jones@example.com
+Subject: Your account has been locked - action required within 24 hours
+Date: Mon, 07 Dec 2026 09:14:22 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Dear Customer,
+
+We detected unusual activity on your account and locked it for your safety.
+
+You must verify your identity within 24 hours or your account will be terminated
+and the remaining balance will be held. To restore access, sign in and confirm
+your password, card number and billing address.
+
+Verify your account now: http://198.51.100.23/paypal/verify?session=4471
+
+If you do not act immediately, we cannot guarantee access to your funds.
+
+Thank you,
+PayPal Security Team

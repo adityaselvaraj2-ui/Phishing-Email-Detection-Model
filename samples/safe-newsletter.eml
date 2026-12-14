@@ -1,0 +1,21 @@
+From: Python Weekly <newsletter@pythonweekly.com>
+To: subscriber@example.com
+Subject: Python Weekly - Issue 681
+Date: Thu, 10 Dec 2026 07:00:00 +0000
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html>
+<body>
+<p>Hello,</p>
+<p>This week: type hints in large code bases, a walk through the new pattern
+matching guide, and a short talk on testing data pipelines.</p>
+<ul>
+  <li><a href="https://www.pythonweekly.com/articles/type-hints">Type hints at scale</a></li>
+  <li><a href="https://www.pythonweekly.com/articles/pattern-matching">Pattern matching, step by step</a></li>
+  <li><a href="https://www.pythonweekly.com/talks/testing-pipelines">Testing data pipelines</a></li>
+</ul>
+<p>You get this mail because you subscribed at pythonweekly.com.
+<a href="https://www.pythonweekly.com/unsubscribe">Unsubscribe</a></p>
+</body>
+</html>

@@ -1,0 +1,139 @@
+{
+  "generated_at": "2026-12-14T21:29:11",
+  "model": {
+    "model_version": 1,
+    "package_version": "1.0.0",
+    "sklearn_version": "1.10.0",
+    "model_name": "Linear SVM",
+    "trained_at": "2026-12-14 21:29:10",
+    "train_size": 4224,
+    "test_size": 1056,
+    "metrics": {
+      "accuracy": 0.9933712121212122,
+      "precision": 0.9959514170040485,
+      "recall": 0.9899396378269618,
+      "f1": 0.992936427850656,
+      "roc_auc": 0.9991901318465353,
+      "specificity": 0.9964221824686941,
+      "confusion_matrix": [
+        [
+          557,
+          2
+        ],
+        [
+          5,
+          492
+        ]
+      ],
+      "test_size": 1056,
+      "per_source": {
+        "enron": {
+          "emails": 238,
+          "accuracy": 1.0
+        },
+        "ling": {
+          "emails": 150,
+          "accuracy": 1.0
+        },
+        "nazario": {
+          "emails": 287,
+          "accuracy": 0.9861
+        },
+        "nigerian": {
+          "emails": 210,
+          "accuracy": 0.9952
+        },
+        "spamassassin": {
+          "emails": 171,
+          "accuracy": 0.9883
+        }
+      },
+      "error_count": 7,
+      "mean_phishing_probability": 0.46855927343050796
+    },
+    "cv": {
+      "accuracy": 0.991003787878788,
+      "f1": 0.9904280835082159,
+      "precision": 0.9909274147474073,
+      "recall": 0.9899295065458208,
+      "fit_seconds": 7.93211563428243
+    },
+    "comparison": {
+      "Logistic Regression": {
+        "accuracy": 0.9883996212121212,
+        "f1": 0.9876478411166114,
+        "precision": 0.9888942373813782,
+        "recall": 0.9864048338368581,
+        "fit_seconds": 4.984802643458049
+      },
+      "Linear SVM": {
+        "accuracy": 0.991003787878788,
+        "f1": 0.9904280835082159,
+        "precision": 0.9909274147474073,
+        "recall": 0.9899295065458208,
+        "fit_seconds": 7.93211563428243
+      }
+    },
+    "top_signals": {
+      "phishing": [
+        "uppercase ratio",
+        "generic greeting",
+        "money hits",
+        "credential hits",
+        "urgency hits",
+        "url shortener"
+      ],
+      "legitimate": [
+        "url no https",
+        "url count",
+        "word count",
+        "dollar signs",
+        "digit ratio"
+      ]
+    }
+  },
+  "test_errors": [
+    {
+      "truth": "Legitimate",
+      "predicted": "Phishing",
+      "subject": "NYTimes.com Article: Texas Pacific Goes Where Others Fear to Spend",
+      "source": "spamassassin"
+    },
+    {
+      "truth": "Phishing",
+      "predicted": "Legitimate",
+      "subject": "HELLO,",
+      "source": "nigerian"
+    },
+    {
+      "truth": "Phishing",
+      "predicted": "Legitimate",
+      "subject": "Mail Update.",
+      "source": "nazario"
+    },
+    {
+      "truth": "Phishing",
+      "predicted": "Legitimate",
+      "subject": "santender@infoemail.com",
+      "source": "nazario"
+    },
+    {
+      "truth": "Phishing",
+      "predicted": "Legitimate",
+      "subject": "Sistema de Alarma SIN CARGO (en comodato)",
+      "source": "nazario"
+    },
+    {
+      "truth": "Legitimate",
+      "predicted": "Phishing",
+      "subject": "[NOVICE] pl/pgsql and returns timestamp type",
+      "source": "spamassassin"
+    },
+    {
+      "truth": "Phishing",
+      "predicted": "Legitimate",
+      "subject": "Wijzigingen in onze Servicevoorwaarden en het Privacybeleid",
+      "source": "nazario"
+    }
+  ]
+}
